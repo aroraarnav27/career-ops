@@ -258,6 +258,69 @@
       "status": "seen_open",
       "first_seen": "2026-12-01",
       "note": "New req id newly captured this run (REQ-30289), surfaced in campusjobs.mlp.com's live 'Analyst' search card list (16 open jobs, down from 17 on 2026-11-28); distinct from the already-tracked REQ-30695 '2027 Quantitative Intern, Dublin (6 Month Internship)'. The 'Quantitative Researcher' role facet held steady at 7 across this and the prior run, suggesting this req existed in that count previously but was not individually captured by the card list until this run. Quantitative Research internship, Dublin -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Quantitative Researcher Intern, New York",
+      "url": "https://mlp.eightfold.ai/careers/job/755957778843",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, surfaced via both the 'Analyst' and 'Analyst Program' keyword searches on campusjobs.mlp.com (REQ-30206) and in the full unfiltered board listing (27 open jobs total). Quantitative Research internship, New York -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Quantitative Researcher Intern, Miami",
+      "url": "https://mlp.eightfold.ai/careers/job/755957778853",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, same searches (REQ-30207). Quantitative Research internship, Miami -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Quantitative Researcher Intern, Hong Kong",
+      "url": "https://campusjobs.mlp.com/careers/job/REQ-30209",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, surfaced via the 'Analyst Program' keyword search (REQ-30209; canonical mlp.eightfold.ai URL not individually captured, only the ats_job_id). Quantitative Research internship, Hong Kong -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Quantitative Researcher Intern, London",
+      "url": "https://campusjobs.mlp.com/careers/job/REQ-30208",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, surfaced via both the 'Analyst' and 'Analyst Program' keyword searches (REQ-30208; canonical mlp.eightfold.ai URL not individually captured, only the ats_job_id). Distinct from the already-tracked '2027 Quantitative Researcher Intern, London (6 Month Internship)' (REQ-30702) -- this is the standard-length variant of the same function/location. Quantitative Research internship, London -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Applied AI Engineer Intern, New York",
+      "url": "https://mlp.eightfold.ai/careers/job/755957778821",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, surfaced in the full unfiltered campusjobs.mlp.com board listing (27 open jobs total, REQ-30174). AI Engineering internship, New York -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Applied AI Engineer Intern, Miami",
+      "url": "https://mlp.eightfold.ai/careers/job/755957778848",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, same full board listing (REQ-30171). AI Engineering internship, Miami -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Compliance Intern, Miami",
+      "url": "https://mlp.eightfold.ai/careers/job/755957778878",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, same full board listing (REQ-30180). Compliance internship, Miami -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Quantitative Modeler Intern, Tel Aviv",
+      "url": "https://mlp.eightfold.ai/careers/job/755959686260",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, same full board listing (REQ-31832). Quantitative Modeling internship, Tel Aviv -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
+    },
+    {
+      "title": "2027 Marketing and Communications Intern, Hong Kong",
+      "url": "https://mlp.eightfold.ai/careers/job/755959495059",
+      "status": "seen_open",
+      "first_seen": "2026-12-04",
+      "note": "New this run, same full board listing (REQ-31713). Marketing/Communications internship, Hong Kong -- not full-time, not the equity-research/investment-analyst archetype. Excluded from notification criteria."
     }
   ],
   "ares": [
@@ -836,6 +899,6 @@
       "note": "New this run, same structured Workday search (keyword match only -- title is Engineer, not Analyst-leveled). Software engineering function, Mumbai -- not the equity-research/investment-analyst archetype. Excluded from notification criteria."
     }
   ],
-  "last_checked": "2026-12-01",
-  "verification_note": "2026-12-01 run: direct Firecrawl live fetch (maxAge:0) of campusjobs.mlp.com's 'Analyst' search reported 16 open jobs (down from 17 on 2026-11-28), role-facet breakdown Quantitative Researcher:7, Quantitative Developer:3 (down from 4), Hedge Fund:3, Investment Banking:3, Applied AI Engineer:1, Compliance:1, Digital Marketing and Social Media:1, Market Risk:1, Sector Specialist:1 -- the net -1 matches one Quantitative Developer intern dropping off; no new category and no full-time Analyst/Analyst Program anywhere in the listing or facets. One previously-uncaptured req (REQ-30289, Dublin Quantitative Researcher Intern) surfaced on the card list this run -- logged, excluded on archetype/internship grounds, not evidence of a new posting given the Quantitative Researcher facet count was unchanged. www.ares.com/us/careers/early-careers re-fetched via Firecrawl (maxAge:0) and unchanged: still exclusively the Dec 2027-Aug 2028 Summer Internship cohort, program start June 2027, no full-time Analyst/Graduate Program for Arnav's Dec 2026-2027 window. For Ares' Workday 'Analyst' keyword search, pulled the FULL result set via the myworkdayjobs-com structured-data provider (3 pages, limit=20) -- 44 jobs total (up from 42 on 2026-11-28). Diffed every req ID against the tracker: 42 of 44 are already-tracked, already-excluded entries. Two genuinely new reqs appeared (R8832 Analyst/Expense Allocation and R8836 Engineer/Client Platforms-Salesforce, both Mumbai) -- both logged and excluded on function/location grounds (accounting and software engineering, not equity-research/investment-analyst, not NY/US). Ran both required web searches: 'site:campusjobs.mlp.com OR site:linkedin.com/jobs \"Millennium Management\" \"Analyst\" entry level 2027' and 'site:ares.com/careers OR site:linkedin.com/jobs \"Ares Management\" \"Analyst\" entry level 2027 graduate' -- neither returned any direct campusjobs.mlp.com/ares.com/linkedin.com/jobs hits (search engine did not honor the site: restriction); only third-party mirrors (MIT CDO, Handshake, Monster, Built In, CareerBuilder, TheLadders, Bright Network) of already-tracked, already-closed, or off-archetype/off-cohort listings, plus the already-closed UBS-partnership Equities Analyst Program posting. No posting meeting BOTH the entry-level equity-research/investment-analyst archetype AND a directly-verified-live status for the Dec 2026-2027 grad window was found at either firm this run. No email was sent."
+  "last_checked": "2026-12-04",
+  "verification_note": "2026-12-04 run: Re-confirmed the previously-closed 'Equities Analyst Program, New York' (mlp.eightfold.ai job 755942100027) still returns HTTP 404 ('The job you are looking for may have closed.'). Ran both required campusjobs.mlp.com keyword searches ('Analyst': 15 open jobs; 'Analyst Program': 11 open jobs) and also pulled the full unfiltered campus board (27 open jobs total) to cross-check for anything the keyword searches might miss. Every result across all three views is a 2027 internship (Quantitative Researcher/Developer/Modeler, Off-Cycle Trading, Applied AI Engineer, Compliance, Marketing & Communications) -- no full-time 'Equities Analyst Program', 'Analyst', or 'Associate Program' posting appears anywhere on the board. 9 previously-uncaptured internship reqs surfaced this run (logged above, all excluded on internship/archetype grounds): REQ-30206/30207/30208/30209 (Quantitative Researcher Intern -- NY/Miami/London/Hong Kong, siblings of the already-tracked Paris/Dublin/Austin/London-6mo postings in the same cohort), REQ-30174/30171 (Applied AI Engineer Intern -- NY/Miami), REQ-30180 (Compliance Intern, Miami), REQ-31832 (Quantitative Modeler Intern, Tel Aviv), REQ-31713 (Marketing and Communications Intern, Hong Kong). Ran both required web searches ('site:campusjobs.mlp.com OR site:linkedin.com/jobs \"Millennium Management\" \"Analyst\" entry level 2027' and 'site:ares.com/careers OR site:linkedin.com/jobs \"Ares Management\" \"Analyst\" entry level 2027 graduate') -- neither honored the site: restriction; only third-party mirrors (MIT CDO, Handshake, Monster, university career sites) of already-tracked, already-closed, or off-archetype/off-cohort listings were returned. For Ares, pulled the FULL Workday 'Analyst' keyword search result set via the myworkdayjobs-com structured-data provider (3 pages, 43 jobs total, down from 44 on 2026-12-01) -- diffed every one of the 43 req IDs against the tracker: all 43 are already-tracked, already-excluded entries (no new reqs this run). Re-fetched www.ares.com/us/careers/early-careers (maxAge:0): unchanged, still exclusively the Dec 2027-Aug 2028 Summer Internship cohort, program start June 2027, no full-time Analyst/Graduate Program for Arnav's Dec 2026-2027 window. No posting meeting BOTH the entry-level equity-research/investment-analyst archetype AND a directly-verified-live status for the Dec 2026-2027 grad window was found at either firm this run. No email was sent."
 }
